@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Osumare Assignment Submission
 
 Two separate projects are included: `backend/` (Node.js + Express REST API) and `frontend/` (responsive HTML/CSS/JavaScript landing page).
@@ -22,3 +23,6 @@ Open `frontend/index.html` in a browser or use VS Code Live Server.
 3. Compare with the actual Figma file and adjust spacing, fonts, colors and assets. The assignment document supplied a placeholder instead of a usable Figma URL, so this implementation follows the provided Real Estate PDF reference and cannot be guaranteed pixel-perfect.
 4. Replace demo contact form behavior with a real endpoint if required.
 5. Review and understand the code; personalize it and be prepared to explain the design and implementation choices.
+=======
+# osumare-fullstack-assignment-2026
+>>>>>>> 632060e890c9d4b74c00c80e645909e7e85876c4
